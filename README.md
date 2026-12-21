@@ -47,4 +47,4 @@ Ante el crecimiento masivo de registros comerciales en el sector retail, las her
 * 📄 **[Leer Documentación Técnica Completa (PDF)](./docs/Documentacion_Reto5_EvaPlanaObispo.pdf)**
 * 📊 **[Ver Presentación Ejecutiva (PPTX)](./docs/Presentacion_Reto5_EvaPlanaObispo.pptx)**
 
-![Resumen Ejecutivo de Resultados](./assets/Resumen%20Ejecutivo%20de%20tus%20Resultados.png)
+![Resumen Ejecutivo de Resultados](./assets/https://github.com/efri1610-rgb/reto-5-bigdata-hadoop-retail/blob/main/assets/resumen.png)

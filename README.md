@@ -42,9 +42,5 @@ Ante volúmenes transaccionales que superan las herramientas locales de análisi
 ---
 *Autora: **Eva Plana Obispo** · Programa Odisea Data (BI y Big Data)*
 
-## 📊 Resultados y Documentación
-* 📄 **[Leer Documentación Técnica Completa (PDF)](./docs/Documentacion_Reto5_EvaPlanaObispo.pdf)**
-* 📊 **[Ver Presentación Ejecutiva (PPTX)](./docs/Presentacion_Reto5_EvaPlanaObispo.pptx)**
 
-![Resumen Ejecutivo de Resultados](./assets/resumen.png)
 

@@ -1,47 +1,46 @@
-# 🐘 Reto 5: Análisis de Grandes Volúmenes de Datos con Hadoop (Hive & MapReduce)
+# Procesamiento Distribuido de Datos Retail en la Nube
 
-Proyecto de **Big Data** desarrollado en **Google Cloud Dataproc** para procesar, optimizar y analizar transacciones históricas de comercio minorista (*Online Retail*), extrayendo patrones de demanda, evolución mensual y rendimiento por mercados internacionales.
+**Arquitectura Big Data con Hadoop, Apache Hive y MapReduce sobre Google Cloud Dataproc**
 
----
+Proyecto de ingeniería de datos diseñado para ingestar, transformar y consultar historiales masivos de comercio electrónico a escala distribuida, optimizando tiempos de respuesta y tráfico de red en clústeres cloud.
 
-## 🎯 Problema de Negocio y Objetivo
-Ante el crecimiento masivo de registros comerciales en el sector retail, las herramientas tradicionales resultan insuficientes. El objetivo de este proyecto es desplegar una arquitectura distribuida con **Hadoop** para:
-* Ingestar y almacenar grandes volúmenes de datos en **HDFS**.
-* Procesar la información mediante consultas SQL en **Apache Hive** y scripts distribuidos **MapReduce en Python**.
-* Aplicar técnicas de optimización (particionado de tablas y uso de *Combiners*) para reducir tiempos de ejecución y consumo de red.
+![Resumen Ejecutivo de Resultados](assets/resumen.png)
 
 ---
 
-## 🛠 Stack Tecnológico y Arquitectura
-* **Infraestructura Cloud:** Google Cloud Platform (GCP) – **Dataproc** & **Cloud Storage (GCS)**.
-* **Almacenamiento Distribuido:** HDFS (Hadoop Distributed File System).
-* **Procesamiento de Datos:** Apache Hive (HiveQL) y Hadoop Streaming con **Python** (`mapper.py`, `reducer.py`).
-* **Visualización y Reporting:** Excel / Power BI / Presentación Ejecutiva.
+### Objetivo y Arquitectura Técnica
+
+Ante volúmenes transaccionales que superan las herramientas locales de análisis, se implementó una solución escalable en la nube:
+
+* **Infraestructura:** Clúster gestionado en Google Cloud Dataproc integrado con almacenamiento distribuido en HDFS y Cloud Storage.
+* **Consultas Analíticas (Hive):** Modelado de tablas internas y externas en HiveQL para extraer evolución mensual, artículos líderes y mercados internacionales.
+* **Procesamiento Paralelo (MapReduce):** Scripts propios en Python ejecutados mediante Hadoop Streaming para agregación distribuida.
 
 ---
 
-## 📂 Estructura del Repositorio
-* `assets/` — Capturas de evidencia del despliegue del clúster, IAM, carga en HDFS, ejecuciones y comparativas de rendimiento.
-* `data/` — Dataset utilizado (`Online Retail.xlsx`).
-* `docs/` — Documentación técnica completa (`Documentacion_Reto5_EvaPlanaObispo.pdf`), presentación ejecutiva (`Presentacion_Reto5_EvaPlanaObispo.pptx`) y reportes visuales de resultados.
-* `entregables/` — Código fuente y resultados exportados:
-  * `analisis_hive_base.sql` y `analisis_hive_opt.sql` (consultas base y particionadas).
-  * `mapper.py` y `reducer.py` (procesamiento MapReduce).
-  * `evolucion_mensual.csv`, `top_paises.csv`, `top_productos.csv` (datasets agregados).
+### Fases de Implementación y Optimización
+
+1. **Despliegue e Ingesta:** Configuración de permisos IAM en el entorno cloud y carga de los registros comerciales hacia HDFS.
+2. **Análisis SQL y Python:** Ejecución paralela mediante sentencias HiveQL y rutinas de mapeo y reducción.
+3. **Ajuste de Rendimiento:** Particionado lógico de tablas en Hive para evitar lecturas completas en disco e incorporación de pasos intermedios de pre-agregación (*Combiners*) para reducir la carga de red durante el intercambio de nodos.
 
 ---
 
-## 🚀 Fases del Proyecto y Optimización
-1. **Despliegue y Seguridad:** Configuración de clúster en Google Cloud Dataproc y gestión de permisos IAM.
-2. **Ingesta en HDFS:** Preparación del dataset e importación al sistema de archivos distribuido.
-3. **Procesamiento Dual:**
-   * **Apache Hive:** Creación de tablas externas/internas y consultas de agregación para ventas mensuales, top productos y mercados internacionales.
-   * **MapReduce (Python):** Desarrollo de scripts *Mapper* y *Reducer* ejecutados mediante *Hadoop Streaming*.
-4. **Optimización de Rendimiento:**
-   * Implementación de **particionado en Hive** para evitar escaneos completos (*Full Table Scans*).
-   * Uso de **Combiners en MapReduce** para pre-agregar datos en los nodos y minimizar el tráfico de red en la fase *Shuffle*.
+### Organización del Repositorio
+
+* `entregables/` — Consultas HiveQL (base y particionadas), scripts de procesamiento en Python y tablas agregadas en formato CSV.
+* `docs/` — Memoria técnica completa en PDF y presentación ejecutiva de conclusiones.
+* `data/` — Conjunto de datos transaccionales de origen.
+* `assets/` — Capturas de despliegue, ejecución en consola y cuadro resumen de resultados.
 
 ---
+
+### Stack Tecnológico
+
+`Hadoop` · `HDFS` · `Apache Hive` · `MapReduce` · `Python 3` · `Google Cloud Dataproc` · `SQL`
+
+---
+*Autora: **Eva Plana Obispo** · Programa Odisea Data (BI y Big Data)*
 
 ## 📊 Resultados y Documentación
 * 📄 **[Leer Documentación Técnica Completa (PDF)](./docs/Documentacion_Reto5_EvaPlanaObispo.pdf)**
